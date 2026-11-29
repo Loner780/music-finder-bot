@@ -4,8 +4,10 @@ __pycache__/
 *$py.class
 *.so
 .Python
+*.pyc
 
 # Virtual environment
+.venv/
 venv/
 env/
 ENV/
@@ -18,13 +20,23 @@ ENV/
 
 # Environment variables
 .env
+.env.save
+*.save
 
 # Downloads and logs
 downloads/
 users_log.txt
+bot.log
+*.log
 
 # Cache
 .cache/
+covers_cache/
+stream_cache/
+
+# Backups
+*.bak.*
+*.bak
 
 # OS
 .DS_Store
@@ -33,3 +45,9 @@ Thumbs.db
 # Project specific
 playlists.json
 shared_playlists.json
+
+# Temp files
+/tmp/
+*.tmp
+mini_app/fix.py
+mini_app/py
